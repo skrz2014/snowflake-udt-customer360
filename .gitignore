@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains / IntelliJ
+.idea/
+*.iml
+
+# Python (if used for automation scripts)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# Logs
+*.log
+
+# Credentials / secrets — never commit these
+*.pem
+*.key
+secrets.json
+.snowflake_credentials
+
+# Build artifacts
+dist/
+build/
+
+# Local images (upload to images/ manually)
+images/*.png
+images/*.jpg
+images/*.jpeg
+images/*.gif
+!images/.gitkeep
